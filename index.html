@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brother's Auto Repair | Providence, RI — Open 7 Days Until 8:30 PM</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #131822;
+      --border: #1f2737;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --green: #10b981;
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 84px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 20px 16px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #6ee7b7;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      background: var(--green);
+      border-radius: 50%;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 16px;
+      margin-bottom: 24px;
+    }
+    .cta-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    @media (max-width: 480px) {
+      .cta-group { grid-template-columns: 1fr; }
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      padding: 15px 18px;
+      border-radius: 12px;
+      transition: transform 0.1s ease, background 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      font-size: 18px;
+      margin-bottom: 14px;
+      color: #ffffff;
+    }
+    .highlight-box {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(37, 99, 235, 0.1);
+      border: 1px solid rgba(37, 99, 235, 0.3);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+    .highlight-box strong {
+      display: block;
+      font-size: 15px;
+      color: #93c5fd;
+    }
+    .highlight-box span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    @media (max-width: 480px) {
+      .services-grid { grid-template-columns: 1fr; }
+    }
+    .service-item {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+    }
+    .service-item strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 2px;
+    }
+    .service-item span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+    .hours-row:last-child { border-bottom: none; }
+    .hours-row span:last-child { font-weight: 600; color: #6ee7b7; }
+    .location-text {
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+    .sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(11, 14, 20, 0.92);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      padding: 12px 16px;
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      z-index: 50;
+    }
+    .sticky-bar .btn {
+      width: 100%;
+      max-width: 420px;
+      padding: 13px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">
+      <span class="dot"></span>
+      Open 7 Days a Week • Until 8:30 PM
+    </div>
+
+    <h1>Brother's Auto Repair</h1>
+    <p class="subtitle">
+      Fast, honest auto diagnostics and repairs in Providence. Other shops close at 5:00 PM—we stay open late every single day so you don't get stranded.
+    </p>
+
+    <div class="cta-group">
+      <a href="tel:+14012650344" class="btn btn-primary">📞 Call (401) 265-0344</a>
+      <a href="sms:+14012650344?&body=Hi%20Brother's%20Auto%20Repair,%20I%20need%20help%20with%20my%20car." class="btn btn-secondary">💬 Text for Estimate</a>
+    </div>
+
+    <div class="highlight-box">
+      <div>
+        <strong>Evening & Weekend Emergency Ready</strong>
+        <span>620 Huntington Ave, Providence, RI 02907</span>
+      </div>
+      <a href="https://maps.google.com/?q=620+Huntington+Ave,+Providence,+RI+02907" target="_blank" rel="noopener" style="color:#60a5fa;font-weight:600;font-size:14px;text-decoration:none;">Directions →</a>
+    </div>
+
+    <div class="card">
+      <h2>Repair & Maintenance Services</h2>
+      <div class="services-grid">
+        <div class="service-item">
+          <strong>Check Engine & Diagnostics</strong>
+          <span>Full computer code scans & electrical troubleshooting</span>
+        </div>
+        <div class="service-item">
+          <strong>Brakes & Rotors</strong>
+          <span>Pad replacement, rotors, calipers & brake fluid</span>
+        </div>
+        <div class="service-item">
+          <strong>Oil Change & Tune-Ups</strong>
+          <span>Synthetic & conventional oil, filters, spark plugs</span>
+        </div>
+        <div class="service-item">
+          <strong>Batteries, Starters & Alternators</strong>
+          <span>No-start diagnostics and fast same-day swaps</span>
+        </div>
+        <div class="service-item">
+          <strong>Suspension & Steering</strong>
+          <span>Struts, shocks, control arms & wheel bearings</span>
+        </div>
+        <div class="service-item">
+          <strong>Heating & A/C Repair</strong>
+          <span>Refrigerant recharge, leaks & blower motors</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Hours — Open 7 Days</h2>
+      <div class="hours-row"><span>Monday – Friday</span><span>Open until 8:30 PM</span></div>
+      <div class="hours-row"><span>Saturday</span><span>Open until 8:30 PM</span></div>
+      <div class="hours-row"><span>Sunday</span><span>Open until 8:30 PM</span></div>
+    </div>
+
+    <div class="card">
+      <h2>Shop Location</h2>
+      <p class="location-text"><strong>620 Huntington Ave, Providence, RI 02907</strong></p>
+      <a href="https://maps.google.com/?q=620+Huntington+Ave,+Providence,+RI+02907" target="_blank" rel="noopener" class="btn btn-secondary">Open in Google Maps</a>
+    </div>
+
+    <footer>
+      Brother's Auto Repair • 620 Huntington Ave, Providence, RI • (401) 265-0344
+    </footer>
+  </div>
+
+  <div class="sticky-bar">
+    <a href="tel:+14012650344" class="btn btn-primary">📞 Call Now: (401) 265-0344</a>
+  </div>
+</body>
+</html>
